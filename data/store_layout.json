@@ -1,0 +1,43 @@
+{
+  "store_id": "STORE_BLR_002",
+  "store_name": "Brigade_Bangalore",
+  "city": "Bangalore",
+  "address": "Brigade Road, Bangalore",
+  "open_hours": { "open": "10:00", "close": "22:00" },
+  "cameras": [
+    { "camera_id": "CAM_1", "label": "Main Floor Left", "coverage": ["EB_KOREAN", "FACE_SHOP", "GOOD_VIBES", "DERMDOC"] },
+    { "camera_id": "CAM_2", "label": "Main Floor Center-Left", "coverage": ["MINIMALIST", "AQUALOGICA", "FRAGRANCE", "NAIL_UNIT", "FOH"] },
+    { "camera_id": "CAM_3", "label": "Main Floor Center / Entry", "coverage": ["FOH", "MAKEUP_UNIT", "ENTRY_EXIT"] },
+    { "camera_id": "CAM_4", "label": "Billing / Cash Counter", "coverage": ["CASH_COUNTER", "ACCESSORIES", "PMU"] },
+    { "camera_id": "CAM_5", "label": "Main Floor Right / Backlit", "coverage": ["MAYBELLINE", "FACES_CANADA", "LAKME", "COLORBAR_SUGAR", "SWISS_BEAUTY", "RENEE_NYBAE", "ALPS_GOODNESS", "STREAX"] }
+  ],
+  "zones": [
+    { "zone_id": "ENTRY_EXIT",      "label": "Entry/Exit",               "type": "threshold",  "camera_ids": ["CAM_3"] },
+    { "zone_id": "FOH",             "label": "Front of House",           "type": "floor",      "camera_ids": ["CAM_2","CAM_3"] },
+    { "zone_id": "EB_KOREAN",       "label": "EB Korean",                "type": "brand_wall", "camera_ids": ["CAM_1"] },
+    { "zone_id": "FACE_SHOP",       "label": "The Face Shop",            "type": "brand_wall", "camera_ids": ["CAM_1"] },
+    { "zone_id": "GOOD_VIBES",      "label": "Good Vibes",               "type": "brand_wall", "camera_ids": ["CAM_1"] },
+    { "zone_id": "DERMDOC",         "label": "DermDoc",                  "type": "brand_wall", "camera_ids": ["CAM_1"] },
+    { "zone_id": "MINIMALIST",      "label": "Minimalist",               "type": "brand_wall", "camera_ids": ["CAM_2"] },
+    { "zone_id": "AQUALOGICA",      "label": "Aqualogica",               "type": "brand_wall", "camera_ids": ["CAM_2"] },
+    { "zone_id": "LAKME_SKIN",      "label": "Lakme Skin",               "type": "brand_wall", "camera_ids": ["CAM_2"] },
+    { "zone_id": "ACCESSORIES",     "label": "Accessories",              "type": "brand_wall", "camera_ids": ["CAM_4"] },
+    { "zone_id": "FRAGRANCE",       "label": "Fragrance",                "type": "specialty",  "camera_ids": ["CAM_2"] },
+    { "zone_id": "NAIL_UNIT",       "label": "Nail Unit",                "type": "specialty",  "camera_ids": ["CAM_2"] },
+    { "zone_id": "MAKEUP_UNIT",     "label": "Makeup Unit",              "type": "demo_unit",  "camera_ids": ["CAM_3"] },
+    { "zone_id": "CASH_COUNTER",    "label": "Cash Counter / Billing",   "type": "billing",    "camera_ids": ["CAM_4"] },
+    { "zone_id": "PMU",             "label": "PMU (Permanent Makeup)",   "type": "specialty",  "camera_ids": ["CAM_4"] },
+    { "zone_id": "MAYBELLINE",      "label": "Maybelline",               "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "FACES_CANADA",    "label": "Faces Canada",             "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "LAKME",           "label": "Lakme Makeup",             "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "COLORBAR_SUGAR",  "label": "Colorbar + Sugar",         "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "SWISS_BEAUTY",    "label": "Swiss Beauty",             "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "RENEE_NYBAE",     "label": "Renee / NY Bae",           "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "ALPS_GOODNESS",   "label": "Alps Goodness",            "type": "brand_wall", "camera_ids": ["CAM_5"] },
+    { "zone_id": "STREAX",          "label": "Streax",                   "type": "brand_wall", "camera_ids": ["CAM_5"] }
+  ],
+  "staff_identifiers": {
+    "note": "Staff wear branded Purplle uniforms/aprons. salesperson_ids from POS: 1178, 971, 523, 1190, 737",
+    "known_salesperson_ids": [1178, 971, 523, 1190, 737]
+  }
+}

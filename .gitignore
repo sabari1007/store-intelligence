@@ -1,0 +1,11 @@
+CCTV Footage/
+*.mp4
+yolov8n.pt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
